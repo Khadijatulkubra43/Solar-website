@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Link | Solar-Powered Sustainable Living</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+
+    <!-- Parallax Background -->
+    <div class="parallax-bg">
+      <div class="parallax-layer"></div>
+    </div>
+
+    <!-- 3D Solar System -->
+    <div class="solar-system">
+      <div class="sun"></div>
+      <div class="orbit" style="width: 300px; height: 300px"></div>
+      <div class="orbit" style="width: 440px; height: 440px"></div>
+      <div class="orbit" style="width: 360px; height: 360px"></div>
+      <div class="planet planet-1"></div>
+      <div class="planet planet-2"></div>
+      <div class="planet planet-3"></div>
+    </div>
+
+    <!-- Header with Navigation -->
+    <header id="header">
+      <div class="header-bg"></div>
+      <div class="container nav-container">
+        <a href="#" class="logo">
+          <div class="logo-icon">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <div class="logo-text">Link</div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-links" id="desktopNav">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="service.html" class="nav-link">Services</a>
+          <a href="product.html" class="nav-link">Products</a>
+          <a href="blog.html" class="nav-link">Blog</a>
+          <a href="contact.html" class="cta-button">Contact us</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Overlay -->
+      <div class="mobile-overlay" id="mobileOverlay"></div>
+
+      <!-- Mobile Navigation Sidebar -->
+      <div class="mobile-nav" id="mobileNav">
+        <button class="mobile-close-btn" id="mobileCloseBtn">
+          <i class="fas fa-times"></i>
+        </button>
+     <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="service.html" class="nav-link">Services</a>
+          <a href="product.html" class="nav-link">Products</a>
+          <a href="blog.html" class="nav-link">Blog</a>
+          <a href="contact.html" class="cta-button">Contact us</a>
+      </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="title-line">
+              <span class="title-word">Solar-Powered</span>
+              <span class="title-word"> </span>
+              <span class="title-word">Condominiums</span>
+            </span>
+            <span class="title-line">
+              <span class="title-word">Sustainable</span>
+              <span class="title-word"> </span>
+              <span class="title-word">Living</span>
+              <span class="title-word"> </span>
+              <span class="title-word">for</span>
+              <span class="title-word"> </span>
+              <span class="title-word">Couples</span>
+            </span>
+          </h1>
+          <p class="hero-subtitle">
+            Experience a gentle & modern lifestyle in eco-friendly homes
+            designed for mindful couples. Discover the perfect balance of
+            sustainability, comfort, and style.
+          </p>
+          <div class="hero-buttons">
+            <a href="#newsletter" class="cta-button" style="margin-right: 20px"
+              >Subscribe to Newsletter</a
+            >
+            <a
+              href="#condos"
+              class="cta-button"
+              style="
+                background: transparent;
+                border: 2px solid var(--accent-teal);
+              "
+              >Explore Condos</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Brand Introduction -->
+    <section class="brand-intro" id="brand">
+      <div class="container">
+        <div class="intro-grid">
+          <div class="intro-image">
+            <img
+              src="https://img.freepik.com/free-photo/coworkers-brainstorming-solutions-with-mockup-display-solar-plant_482257-126042.jpg?semt=ais_hybrid&w=740&q=80"
+              alt="Link Brand Introduction"
+            />
+          </div>
+          <div class="intro-content">
+            <h2>Who is Link?</h2>
+            <p>
+              Link is an eco-friendly real estate company specializing in used
+              condominiums with integrated solar power systems. We believe in
+              creating comfortable, mindful living spaces that harmonize modern
+              convenience with environmental responsibility.
+            </p>
+            <p>
+              Our mission is to make sustainable living accessible to couples
+              who value both their relationship with each other and their
+              relationship with the planet. Every Link home is designed to
+              reduce your carbon footprint while enhancing your quality of life.
+            </p>
+            <p>
+              By choosing Link, you're not just buying a home—you're investing
+              in a lifestyle that prioritizes clean energy, thoughtful design,
+              and community connection.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Our Values -->
+    <section class="values-section" id="values">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Values</h2>
+          <p>The principles that guide everything we do at Link.</p>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-number">01</div>
+            <div class="value-icon">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <h3>Sustainability</h3>
+            <p>
+              Clean energy solutions that reduce environmental impact while
+              creating healthier living spaces for you and future generations.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-number">02</div>
+            <div class="value-icon">
+              <i class="fas fa-sun"></i>
+            </div>
+            <h3>Solar Power</h3>
+            <p>
+              Harnessing renewable energy to power homes, reducing reliance on
+              traditional grids and lowering electricity costs.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-number">03</div>
+            <div class="value-icon">
+              <i class="fas fa-brain"></i>
+            </div>
+            <h3>Mindful Urban Living</h3>
+            <p>
+              Creating spaces that encourage presence, connection, and
+              intentional living in urban environments.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-number">04</div>
+            <div class="value-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>Reduced Carbon Footprint</h3>
+            <p>
+              Every Link home reduces CO₂ emissions by 5-10 tons annually,
+              contributing to a cleaner planet.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-number">05</div>
+            <div class="value-icon">
+              <i class="fas fa-piggy-bank"></i>
+            </div>
+            <h3>Long-term Cost Savings</h3>
+            <p>
+              Solar-powered homes save up to 80% on electricity bills, making
+              sustainable living financially smart.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Why Solar-Powered Condos -->
+    <section class="why-solar" id="solar">
+      <div class="container">
+        <div class="section-title">
+          <h2>Why Solar-Powered Condos</h2>
+          <p>Experience the benefits of renewable energy living.</p>
+        </div>
+
+        <div class="solar-features">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-bolt"></i>
+            </div>
+            <h3>Renewable Energy Homes</h3>
+            <p>
+              Generate your own clean electricity with state-of-the-art solar
+              panel systems.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-money-bill-wave"></i>
+            </div>
+            <h3>Lower Electricity Bills</h3>
+            <p>
+              Reduce your monthly utility costs by up to 80% with efficient
+              solar technology.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-seedling"></i>
+            </div>
+            <h3>Environment-Friendly</h3>
+            <p>
+              Significantly reduce your carbon footprint and contribute to a
+              cleaner planet.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-home"></i>
+            </div>
+            <h3>Energy Independence</h3>
+            <p>
+              Generate your own power and reduce dependence on traditional
+              energy grids.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-cogs"></i>
+            </div>
+            <h3>Smart Living Solutions</h3>
+            <p>
+              Integrated smart home technology optimizes energy use and enhances
+              comfort.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Featured Condominiums -->
+    <section class="condos-section" id="condos">
+      <div class="container">
+        <div class="section-title">
+          <h2>Featured Condominiums</h2>
+          <p>
+            Discover our available solar-powered homes designed for modern
+            living.
+          </p>
+        </div>
+
+        <div class="condo-showcase">
+          <div class="condo-card">
+            <div class="condo-image">
+              <img
+                src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                alt="Solara Nexus"
+              />
+            </div>
+            <div class="condo-content">
+              <span class="condo-badge">Available</span>
+              <h3>Solara Nexus</h3>
+              <div class="condo-price">$489,000</div>
+              <div class="condo-specs">
+                <span class="spec-item">2 Bedrooms</span>
+                <span class="spec-item">2 Bathrooms</span>
+                <span class="spec-item">1,450 sq ft</span>
+                <span class="spec-item">Downtown</span>
+              </div>
+              <p>
+                Panoramic solar windows generate 85% of energy needs. Features
+                bamboo flooring and energy-efficient appliances.
+              </p>
+              <a
+                href="#newsletter"
+                class="cta-button"
+                style="
+                  display: inline-block;
+                  margin-top: 20px;
+                  padding: 10px 25px;
+                "
+                >Request Details</a
+              >
+            </div>
+          </div>
+
+          <div class="condo-card">
+            <div class="condo-image">
+              <img
+                src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                alt="Verde Haven"
+              />
+            </div>
+            <div class="condo-content">
+              <span class="condo-badge">Premium</span>
+              <h3>Verde Haven</h3>
+              <div class="condo-price">$425,000</div>
+              <div class="condo-specs">
+                <span class="spec-item">2 Bedrooms</span>
+                <span class="spec-item">1.5 Bathrooms</span>
+                <span class="spec-item">1,250 sq ft</span>
+                <span class="spec-item">Green District</span>
+              </div>
+              <p>
+                Charming condo with integrated solar shingles and rainwater
+                harvesting system. Includes access to community garden.
+              </p>
+              <a
+                href="#newsletter"
+                class="cta-button"
+                style="
+                  display: inline-block;
+                  margin-top: 20px;
+                  padding: 10px 25px;
+                "
+                >Request Details</a
+              >
+            </div>
+          </div>
+
+          <div class="condo-card">
+            <div class="condo-image">
+              <img
+                src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                alt="Sunrise Terrace"
+              />
+            </div>
+            <div class="condo-content">
+              <span class="condo-badge">New Listing</span>
+              <h3>Sunrise Terrace</h3>
+              <div class="condo-price">$565,000</div>
+              <div class="condo-specs">
+                <span class="spec-item">3 Bedrooms</span>
+                <span class="spec-item">2 Bathrooms</span>
+                <span class="spec-item">1,650 sq ft</span>
+                <span class="spec-item">Hillside</span>
+              </div>
+              <p>
+                Spacious corner unit with solar balcony and smart home
+                technology. Features triple-pane windows and geothermal heating.
+              </p>
+              <a
+                href="#newsletter"
+                class="cta-button"
+                style="
+                  display: inline-block;
+                  margin-top: 20px;
+                  padding: 10px 25px;
+                "
+                >Request Details</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Designed for Couples -->
+    <section class="couples-section" id="couples">
+      <div class="container">
+        <div class="section-title">
+          <h2>Designed for Couples</h2>
+          <p>Homes crafted with your relationship and lifestyle in mind.</p>
+        </div>
+
+        <div class="couples-grid">
+          <div class="couple-feature">
+            <div class="couple-icon">
+              <i class="fas fa-couch"></i>
+            </div>
+            <h3>Comfortable Shared Spaces</h3>
+            <p>
+              Open floor plans designed for connection and quality time
+              together.
+            </p>
+          </div>
+
+          <div class="couple-feature">
+            <div class="couple-icon">
+              <i class="fas fa-tree"></i>
+            </div>
+            <h3>Quiet & Peaceful Neighborhoods</h3>
+            <p>
+              Located in serene communities that prioritize tranquility and
+              connection.
+            </p>
+          </div>
+
+          <div class="couple-feature">
+            <div class="couple-icon">
+              <i class="fas fa-paint-roller"></i>
+            </div>
+            <h3>Modern Interiors</h3>
+            <p>
+              Thoughtfully designed spaces with contemporary finishes and
+              natural light.
+            </p>
+          </div>
+
+          <div class="couple-feature">
+            <div class="couple-icon">
+              <i class="fas fa-ruler-combined"></i>
+            </div>
+            <h3>Practical Layouts</h3>
+            <p>
+              Efficient use of space that supports your daily routines and
+              lifestyle.
+            </p>
+          </div>
+
+          <div class="couple-feature">
+            <div class="couple-icon">
+              <i class="fas fa-home"></i>
+            </div>
+            <h3>Future-Focused Homes</h3>
+            <p>
+              Spaces that adapt and grow with you through different life stages.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. How It Works -->
+    <section class="process-section" id="process">
+      <div class="container">
+        <div class="section-title">
+          <h2>How It Works</h2>
+          <p>Your journey to sustainable living with Link.</p>
+        </div>
+
+        <div class="steps-container">
+          <div class="step">
+            <div class="step-number">1</div>
+            <h3>Browse Condos</h3>
+            <p>
+              Explore our selection of solar-powered condominiums and find your
+              perfect match.
+            </p>
+          </div>
+
+          <div class="step">
+            <div class="step-number">2</div>
+            <h3>Learn Solar Benefits</h3>
+            <p>
+              Understand the advantages of solar living and how it enhances your
+              lifestyle.
+            </p>
+          </div>
+
+          <div class="step">
+            <div class="step-number">3</div>
+            <h3>Contact Link</h3>
+            <p>
+              Connect with our team for personalized guidance and detailed
+              information.
+            </p>
+          </div>
+
+          <div class="step">
+            <div class="step-number">4</div>
+            <h3>Schedule a Visit</h3>
+            <p>
+              Tour your selected condo and experience solar-powered living
+              firsthand.
+            </p>
+          </div>
+
+          <div class="step">
+            <div class="step-number">5</div>
+            <h3>Move Sustainably</h3>
+            <p>
+              Begin your journey in a home that supports both your relationship
+              and the planet.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Sustainable Living Benefits -->
+    <section class="benefits-section" id="benefits">
+      <div class="container">
+        <div class="section-title">
+          <h2>Sustainable Living Benefits</h2>
+          <p>The advantages of choosing an eco-conscious lifestyle.</p>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-icon">
+              <i class="fas fa-recycle"></i>
+            </div>
+            <h3>Reduced Energy Waste</h3>
+            <p>
+              Smart systems minimize energy consumption while maintaining
+              comfort.
+            </p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon">
+              <i class="fas fa-heartbeat"></i>
+            </div>
+            <h3>Healthier Lifestyle</h3>
+            <p>
+              Clean energy and natural materials contribute to better indoor air
+              quality.
+            </p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <h3>Eco-Conscious Choices</h3>
+            <p>
+              Live in alignment with your values and make a positive
+              environmental impact.
+            </p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>Investment Value</h3>
+            <p>
+              Solar homes appreciate faster and maintain higher resale values.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Trust & Transparency -->
+    <section class="trust-section" id="trust">
+      <div class="container">
+        <div class="section-title">
+          <h2>Trust & Transparency</h2>
+          <p>Our commitment to honest, reliable service.</p>
+        </div>
+
+        <div class="trust-grid">
+          <div class="trust-item">
+            <div class="trust-icon">
+              <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Verified Properties</h3>
+            <p>
+              Thoroughly inspected and certified solar systems in every home.
+            </p>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon">
+              <i class="fas fa-file-alt"></i>
+            </div>
+            <h3>Clear Documentation</h3>
+            <p>
+              Complete transparency in all contracts and energy performance
+              data.
+            </p>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon">
+              <i class="fas fa-tag"></i>
+            </div>
+            <h3>Honest Pricing</h3>
+            <p>No hidden fees, with clear breakdown of costs and savings.</p>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon">
+              <i class="fas fa-cogs"></i>
+            </div>
+            <h3>Reliable Technology</h3>
+            <p>
+              High-quality solar systems with comprehensive warranties and
+              support.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Blog Preview -->
+    <section class="blog-preview" id="blog">
+      <div class="container">
+        <div class="section-title">
+          <h2>Blog Preview</h2>
+          <p>Insights and inspiration for sustainable living.</p>
+        </div>
+
+        <div class="blog-grid">
+          <div class="blog-card">
+            <div class="blog-image">
+              <img
+                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                alt="Solar Energy Education"
+              />
+            </div>
+            <div class="blog-content">
+              <span class="blog-category">Solar Energy</span>
+              <h3>Maximizing Your Solar Investment</h3>
+              <p class="blog-excerpt">
+                Learn how to optimize your solar panel performance throughout
+                different seasons and maximize your energy savings.
+              </p>
+              <a
+                href="#"
+                class="nav-link"
+                style="display: inline-block; color: var(--accent-teal)"
+                >Read More →</a
+              >
+            </div>
+          </div>
+
+          <div class="blog-card">
+            <div class="blog-image">
+              <img
+                src="https://images.unsplash.com/photo-1513584684374-8bab748fbf90?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                alt="Sustainable Living Tips"
+              />
+            </div>
+            <div class="blog-content">
+              <span class="blog-category">Lifestyle</span>
+              <h3>Creating a Sustainable Home Together</h3>
+              <p class="blog-excerpt">
+                Practical tips for couples looking to build an eco-friendly
+                lifestyle in their new home.
+              </p>
+              <a
+                href="#"
+                class="nav-link"
+                style="display: inline-block; color: var(--accent-teal)"
+                >Read More →</a
+              >
+            </div>
+          </div>
+
+          <div class="blog-card">
+            <div class="blog-image">
+              <img
+                src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                alt="Home Care Guides"
+              />
+            </div>
+            <div class="blog-content">
+              <span class="blog-category">Home Care</span>
+              <h3>Maintaining Your Solar System</h3>
+              <p class="blog-excerpt">
+                Simple maintenance routines to keep your solar panels performing
+                at their best year-round.
+              </p>
+              <a
+                href="#"
+                class="nav-link"
+                style="display: inline-block; color: var(--accent-teal)"
+                >Read More →</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Newsletter Subscription -->
+    <section class="newsletter-section" id="newsletter">
+      <div class="particle-container" id="particles"></div>
+      <div class="container">
+        <div class="newsletter-container">
+          <div class="newsletter-box">
+            <h2 class="newsletter-title">Stay Connected</h2>
+            <p class="newsletter-desc">
+              Subscribe for updates on new condos, sustainability insights, and
+              solar living tips delivered gently to your inbox.
+            </p>
+
+            <form class="newsletter-form" id="subscribe-form">
+              <input
+                type="email"
+                class="newsletter-input"
+                placeholder="Your email address"
+                required
+              />
+              <button type="submit" class="cta-button">Subscribe Now</button>
+            </form>
+
+            <p
+              style="
+                margin-top: 30px;
+                color: var(--text-light);
+                font-size: 0.9rem;
+              "
+            >
+              We respect your inbox and privacy. Unsubscribe anytime.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Final Call to Action -->
+    <section class="final-cta" id="final-cta">
+      <div class="container">
+        <h2>Join the Link Community</h2>
+        <p>
+          Begin your journey toward sustainable living in a home designed for
+          connection, comfort, and conscious living. Your eco-friendly future
+          starts here.
+        </p>
+        <a
+          href="#newsletter"
+          class="cta-button"
+          style="font-size: 1.2rem; padding: 18px 40px"
+          >Start Sustainable Living</a
+        >
+      </div>
+    </section>
+
+    <!-- 13. Footer -->
+    <footer id="contact">
+      <div class="footer-gradient"></div>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <div class="footer-logo">Link</div>
+            <p class="footer-description">
+              Creating sustainable, solar-powered homes for couples who value
+              eco-friendly living without compromising on comfort and style.
+            </p>
+            <div class="social-links">
+              <a href="#" class="social-link"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-pinterest-p"></i
+              ></a>
+              <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h3 class="footer-heading">About Link</h3>
+            <ul class="footer-links">
+              <li><a href="#brand">Our Story</a></li>
+              <li><a href="#values">Our Values</a></li>
+              <li><a href="#trust">Trust & Transparency</a></li>
+              <li><a href="#process">How It Works</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3 class="footer-heading">Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="service.html">Services</a></li>
+              <li><a href="product.html">Product</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3 class="footer-heading">Blog Access</h3>
+            <ul class="footer-links">
+              <li><a href="#">Sustainable Living Tips</a></li>
+              <li><a href="#">Solar Energy Education</a></li>
+              <li><a href="#">Home Care Guides</a></li>
+              <li><a href="#">Eco Lifestyle Articles</a></li>
+              <li><a href="#">Couples' Resources</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3 class="footer-heading">Contact</h3>
+            <ul class="footer-links">
+              <li>
+                <a href="mailto:info@linkliving.com">info@linkliving.com</a>
+              </li>
+              <li><a href="tel:+15551234567">(555) 123-4567</a></li>
+              <li>123 Solar Way</li>
+              <li>Green City, GC 10001</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="copyright">
+          <p>
+            &copy; 2023 Link Sustainable Living. All rights reserved. | Powered
+            by Renewable Energy
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" id="backToTop">
+      <i class="fas fa-arrow-up"></i>
+    </a>
+    <script src="app.js"></script>
+  </body>
+</html>

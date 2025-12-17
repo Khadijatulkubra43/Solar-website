@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link - Sustainable Living Insights</title>
+    <link rel="stylesheet" href="blog.css">
+    <link rel="stylesheet" href="blog.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+   
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+ <!-- Parallax Background -->
+    <div class="parallax-bg">
+      <div class="parallax-layer"></div>
+    </div>
+
+    <!-- 3D Solar System -->
+    <div class="solar-system">
+      <div class="sun"></div>
+      <div class="orbit" style="width: 300px; height: 300px"></div>
+      <div class="orbit" style="width: 440px; height: 440px"></div>
+      <div class="orbit" style="width: 360px; height: 360px"></div>
+      <div class="planet planet-1"></div>
+      <div class="planet planet-2"></div>
+      <div class="planet planet-3"></div>
+    </div>
+    <!-- Header with Navigation -->
+    <header id="header">
+      <div class="header-bg"></div>
+      <div class="container nav-container">
+        <a href="#" class="logo">
+          <div class="logo-icon">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <div class="logo-text">Link</div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-links" id="desktopNav">
+            <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="service.html" class="nav-link">Services</a>
+          <a href="product.html" class="nav-link">Products</a>
+          <a href="blog.html" class="nav-link">Blog</a>
+          <a href="contact.html" class="cta-button">Contact us</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Overlay -->
+      <div class="mobile-overlay" id="mobileOverlay"></div>
+
+      <!-- Mobile Navigation Sidebar -->
+      <div class="mobile-nav" id="mobileNav">
+        <button class="mobile-close-btn" id="mobileCloseBtn">
+          <i class="fas fa-times"></i>
+        </button>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="service.html" class="nav-link">Services</a>
+        <a href="product.html" class="nav-link">Products</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="cta-button">Contact us</a>
+      </div>
+    </header>
+
+
+    <!-- Modern Hero Section -->
+    <section class="modern-hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">Sustainable Living Insights</span>
+                <h1 class="hero-title">Solar-Powered Stories & Eco-Living Wisdom</h1>
+                <p class="hero-subtitle">Discover expert insights, real-life experiences, and practical guides for sustainable living in solar-powered homes designed for modern couples.</p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="156">0</div>
+                        <div class="stat-label">Articles Published</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="24">0</div>
+                        <div class="stat-label">Expert Authors</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="5">0</div>
+                        <div class="stat-label">Categories</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Articles -->
+    <section class="featured-section" id="featured">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-title">
+                    <h2>Featured Stories</h2>
+                    <p class="section-subtitle">Top picks from our editorial team on sustainable living</p>
+                </div>
+                <div class="section-controls">
+                    <div class="nav-arrow" id="prevArrow">
+                        <i class="fas fa-chevron-left"></i>
+                    </div>
+                    <div class="nav-arrow" id="nextArrow">
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="featured-grid" id="featuredGrid">
+                <div class="modern-card main-featured">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Solar Living">
+                        <div class="card-overlay"></div>
+                        <div class="card-badge">Editor's Choice</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="card-category">Solar Energy</span>
+                            <span class="read-time"><i class="far fa-clock"></i> 8 min read</span>
+                        </div>
+                        <h3>The Complete Guide to Maximizing Your Solar Investment in 2024</h3>
+                        <p class="card-excerpt">Learn how to optimize your solar panel performance throughout different seasons and maximize your energy savings with our comprehensive guide.</p>
+                        <div class="card-footer">
+                            <div class="author">
+                                <div class="author-avatar">SA</div>
+                                <div class="author-info">
+                                    <div class="author-name">Sarah Anderson</div>
+                                    <div>Solar Expert</div>
+                                </div>
+                            </div>
+                            <a href="#" class="card-action">
+                                Read Article
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="modern-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf90?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sustainable Home">
+                        <div class="card-overlay"></div>
+                        <div class="card-badge">Popular</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="card-category">For Couples</span>
+                            <span class="read-time"><i class="far fa-clock"></i> 6 min read</span>
+                        </div>
+                        <h3>Designing Your Dream Sustainable Home Together</h3>
+                        <p class="card-excerpt">A couple's guide to creating an eco-friendly living space that balances style, comfort, and sustainability.</p>
+                        <div class="card-footer">
+                            <div class="author">
+                                <div class="author-avatar">MJ</div>
+                                <div class="author-info">
+                                    <div class="author-name">Michael & Julia</div>
+                                    <div>Homeowners</div>
+                                </div>
+                            </div>
+                            <a href="#" class="card-action">
+                                Read Article
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories-section" id="categories">
+        <div class="container">
+            <div class="section-title">
+                <h2>Explore Categories</h2>
+                <p class="section-subtitle">Browse articles by topics that matter to you</p>
+            </div>
+            
+            <div class="categories-container">
+                <div class="category-item" data-category="all">
+                    <div class="category-count">42</div>
+                    <div class="category-icon">
+                        <i class="fas fa-th-large"></i>
+                    </div>
+                    <h4>All Articles</h4>
+                </div>
+                
+                <div class="category-item" data-category="solar">
+                    <div class="category-count">28</div>
+                    <div class="category-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h4>Solar Energy</h4>
+                </div>
+                
+                <div class="category-item" data-category="homes">
+                    <div class="category-count">35</div>
+                    <div class="category-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h4>Eco-Homes</h4>
+                </div>
+                
+                <div class="category-item" data-category="couples">
+                    <div class="category-count">24</div>
+                    <div class="category-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h4>For Couples</h4>
+                </div>
+                
+                <div class="category-item" data-category="tech">
+                    <div class="category-count">18</div>
+                    <div class="category-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h4>Green Tech</h4>
+                </div>
+                
+                <div class="category-item" data-category="lifestyle">
+                    <div class="category-count">31</div>
+                    <div class="category-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h4>Lifestyle</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Articles -->
+    <section class="blog-grid-section" id="latest">
+        <div class="container">
+            <div class="section-title">
+                <h2>Latest Articles</h2>
+                <p class="section-subtitle">Fresh perspectives on sustainable living</p>
+            </div>
+            
+            <div class="blog-grid">
+                <div class="modern-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1548345680-f5475ea5df84?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Solar Panel">
+                        <div class="card-overlay"></div>
+                        <div class="card-badge">New</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="card-category">Solar Energy</span>
+                            <span class="read-time"><i class="far fa-clock"></i> 7 min read</span>
+                        </div>
+                        <h3>Understanding Solar Panel Efficiency in Urban Environments</h3>
+                        <p class="card-excerpt">How city living affects solar performance and strategies for maximizing energy production in urban settings.</p>
+                        <div class="card-footer">
+                            <div class="author">
+                                <div class="author-avatar">DC</div>
+                                <div class="author-info">
+                                    <div class="author-name">Dr. Chen</div>
+                                    <div>Energy Scientist</div>
+                                </div>
+                            </div>
+                            <a href="#" class="card-action">
+                                Read Article
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="modern-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Couple's Home">
+                        <div class="card-overlay"></div>
+                        <div class="card-badge">Trending</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="card-category">For Couples</span>
+                            <span class="read-time"><i class="far fa-clock"></i> 5 min read</span>
+                        </div>
+                        <h3>Designing Shared Spaces: Creating Harmony in Small Condos</h3>
+                        <p class="card-excerpt">Space-saving solutions and design tips for couples living in compact, solar-powered condominiums.</p>
+                        <div class="card-footer">
+                            <div class="author">
+                                <div class="author-avatar">LE</div>
+                                <div class="author-info">
+                                    <div class="author-name">Lisa Evans</div>
+                                    <div>Interior Designer</div>
+                                </div>
+                            </div>
+                            <a href="#" class="card-action">
+                                Read Article
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="modern-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Smart Home">
+                        <div class="card-overlay"></div>
+                        <div class="card-badge">Guide</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="card-category">Green Tech</span>
+                            <span class="read-time"><i class="far fa-clock"></i> 9 min read</span>
+                        </div>
+                        <h3>Smart Home Integration with Solar Systems</h3>
+                        <p class="card-excerpt">How to connect your solar system with smart home devices for maximum efficiency and convenience.</p>
+                        <div class="card-footer">
+                            <div class="author">
+                                <div class="author-avatar">TR</div>
+                                <div class="author-info">
+                                    <div class="author-name">Tech Review</div>
+                                    <div>Expert Team</div>
+                                </div>
+                            </div>
+                            <a href="#" class="card-action">
+                                Read Article
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Articles -->
+    <section class="trending-section" id="trending">
+        <div class="container">
+            <div class="section-title">
+                <h2>Trending Now</h2>
+                <p class="section-subtitle">What our community is reading this week</p>
+            </div>
+            
+            <div class="trending-grid">
+                <div class="trending-main modern-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Water Conservation">
+                        <div class="card-overlay"></div>
+                        <div class="card-badge">#1 Trending</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="card-category">Lifestyle</span>
+                            <span class="read-time"><i class="far fa-clock"></i> 6 min read</span>
+                        </div>
+                        <h3>Water Conservation Techniques for Modern Urban Homes</h3>
+                        <p class="card-excerpt">Simple yet effective methods to reduce water usage and create a more sustainable household in urban environments.</p>
+                        <div class="card-footer">
+                            <div class="author">
+                                <div class="author-avatar">WG</div>
+                                <div class="author-info">
+                                    <div class="author-name">Water Guardians</div>
+                                    <div>Conservation Group</div>
+                                </div>
+                            </div>
+                            <a href="#" class="card-action">
+                                Read Article
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="trending-sidebar">
+                    <div class="trending-item">
+                        <div class="trending-rank">02</div>
+                        <div class="trending-content">
+                            <h4>The Future of Home Energy Storage Systems</h4>
+                            <div class="card-meta">
+                                <span class="read-time"><i class="far fa-clock"></i> 8 min</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="trending-item">
+                        <div class="trending-rank">03</div>
+                        <div class="trending-content">
+                            <h4>Budgeting for Sustainable Home Upgrades</h4>
+                            <div class="card-meta">
+                                <span class="read-time"><i class="far fa-clock"></i> 7 min</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="trending-item">
+                        <div class="trending-rank">04</div>
+                        <div class="trending-content">
+                            <h4>Creating a Zero-Waste Kitchen</h4>
+                            <div class="card-meta">
+                                <span class="read-time"><i class="far fa-clock"></i> 5 min</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="trending-item">
+                        <div class="trending-rank">05</div>
+                        <div class="trending-content">
+                            <h4>Seasonal Solar Maintenance Guide</h4>
+                            <div class="card-meta">
+                                <span class="read-time"><i class="far fa-clock"></i> 6 min</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modern Newsletter -->
+    <section class="newsletter-modern" id="newsletter">
+        <div class="container">
+            <div class="newsletter-container">
+                <div class="newsletter-box">
+                    <h2 class="newsletter-title">Join Our Community</h2>
+                    <p style="color: var(--text-light); font-size: 1.2rem; margin-bottom: 20px;">Get weekly insights on sustainable living, solar energy tips, and exclusive content.</p>
+                    
+                    <form class="newsletter-form-modern" id="newsletterForm">
+                        <div class="form-group">
+                            <input type="email" class="form-input" id="newsletterEmail" placeholder=" " required>
+                            <label for="newsletterEmail" class="form-label">Your email address</label>
+                        </div>
+                        <button type="submit" class="cta-button" style="padding: 20px 40px; font-size: 1.1rem;">
+                            <i class="fas fa-paper-plane" style="margin-right: 10px;"></i> Subscribe Now
+                        </button>
+                    </form>
+                    
+                    <p style="margin-top: 30px; color: var(--text-light); font-size: 0.9rem;">
+                        <i class="fas fa-lock" style="margin-right: 8px;"></i> We respect your privacy. Unsubscribe anytime.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modern Footer -->
+    <footer class="modern-footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">Link</div>
+                    <p class="footer-description">Your trusted source for sustainable living insights, solar-powered home stories, and eco-friendly lifestyle tips for conscious couples.</p>
+                    <div class="social-links-modern">
+                        <a href="#" class="social-link-modern"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link-modern"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" class="social-link-modern"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link-modern"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link-modern"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Link</a></li>
+                        <li><a href="services.html"><i class="fas fa-chevron-right"></i> Our Services</a></li>
+                        <li><a href="condos.html"><i class="fas fa-chevron-right"></i> Available Condos</a></li>
+                        <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-heading">Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Solar Energy</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Eco-Homes</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> For Couples</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Green Tech</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Sustainable Living</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-heading">Contact Us</h3>
+                    <ul class="footer-links">
+                        <li><a href="mailto:blog@linkliving.com"><i class="fas fa-envelope"></i> blog@linkliving.com</a></li>
+                        <li><a href="tel:+15551234567"><i class="fas fa-phone"></i> (555) 123-4567</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> 123 Solar Way, Green City</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright-modern">
+                <p>&copy; 2023 Link Sustainable Living Blog. All rights reserved. | Quality Content for Sustainable Living</p>
+                <p style="margin-top: 10px; font-size: 0.8rem; opacity: 0.7;">Designed with <i class="fas fa-heart" style="color: var(--accent-pink);"></i> for a sustainable future</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modern Back to Top -->
+    <a href="#hero" class="back-to-top-modern" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+  <script src="blog.js"></script>
+</body>
+</html>

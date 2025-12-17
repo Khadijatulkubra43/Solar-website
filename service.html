@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Link - Solar-Powered Sustainable Living</title>
+    <link rel="stylesheet" href="service.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+
+    <!-- Parallax Background -->
+    <div class="parallax-bg">
+      <div class="parallax-layer"></div>
+    </div>
+
+    <!-- 3D Solar System -->
+    <div class="solar-system">
+      <div class="sun"></div>
+      <div class="orbit" style="width: 300px; height: 300px"></div>
+      <div class="orbit" style="width: 440px; height: 440px"></div>
+      <div class="orbit" style="width: 360px; height: 360px"></div>
+      <div class="planet planet-1"></div>
+      <div class="planet planet-2"></div>
+      <div class="planet planet-3"></div>
+    </div>
+
+    <!-- Header with Navigation -->
+  <header id="header">
+      <div class="header-bg"></div>
+      <div class="container nav-container">
+        <a href="#" class="logo">
+          <div class="logo-icon">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <div class="logo-text">Link</div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-links" id="desktopNav">
+            <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="service.html" class="nav-link">Services</a>
+          <a href="product.html" class="nav-link">Products</a>
+          <a href="blog.html" class="nav-link">Blog</a>
+          <a href="contact.html" class="cta-button">Contact us</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Overlay -->
+      <div class="mobile-overlay" id="mobileOverlay"></div>
+
+      <!-- Mobile Navigation Sidebar -->
+      <div class="mobile-nav" id="mobileNav">
+        <button class="mobile-close-btn" id="mobileCloseBtn">
+          <i class="fas fa-times"></i>
+        </button>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="service.html" class="nav-link">Services</a>
+        <a href="product.html" class="nav-link">Products</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="cta-button">Contact us</a>
+      </div>
+    </header>
+
+    <!-- 1. Services Hero Section -->
+    <section class="services-hero" id="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="title-line">
+              <span class="title-word">Our</span>
+              <span class="title-word">Services</span>
+            </span>
+          </h1>
+          <p class="hero-subtitle">
+            Comprehensive sustainable real estate solutions designed
+            specifically for couples seeking solar-powered, eco-friendly living.
+          </p>
+
+          <div class="hero-tags">
+            <span class="hero-tag">Sustainable real estate solutions</span>
+            <span class="hero-tag">Solar-powered living</span>
+            <span class="hero-tag">Eco-friendly condos for couples</span>
+          </div>
+
+          <div class="hero-buttons">
+            <a
+              href="#consultation"
+              class="cta-button"
+              style="margin-right: 20px"
+              >Book Consultation</a
+            >
+            <a
+              href="#services"
+              class="cta-button"
+              style="
+                background: transparent;
+                border: 2px solid var(--accent-teal);
+              "
+              >Explore Services</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Property Curation & Selection -->
+    <section class="services-section" id="curation">
+      <div class="container">
+        <div class="section-title">
+          <h2>Property Curation & Selection</h2>
+          <p>
+            Carefully selected used condominiums transformed into sustainable
+            homes
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-number">01</div>
+            <div class="service-icon">
+              <i class="fas fa-search"></i>
+            </div>
+            <h3>Used Condominium Sourcing</h3>
+            <p>
+              We meticulously source pre-owned condominiums with excellent solar
+              potential, ideal locations, and solid structural integrity.
+            </p>
+            <ul class="service-features">
+              <li>Market analysis and property scouting</li>
+              <li>Location evaluation for solar optimization</li>
+              <li>Building condition assessment</li>
+              <li>Community and neighborhood research</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <div class="service-number">02</div>
+            <div class="service-icon">
+              <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Quality-Checked Properties</h3>
+            <p>
+              Every property undergoes rigorous inspection to ensure it meets
+              our standards for sustainability and livability.
+            </p>
+            <ul class="service-features">
+              <li>Structural integrity verification</li>
+              <li>Energy efficiency potential assessment</li>
+              <li>Solar compatibility evaluation</li>
+              <li>Comprehensive inspection reports</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <div class="service-number">03</div>
+            <div class="service-icon">
+              <i class="fas fa-sun"></i>
+            </div>
+            <h3>Solar-Ready Homes</h3>
+            <p>
+              Properties are evaluated and prepared for optimal solar
+              integration, ensuring maximum energy generation potential.
+            </p>
+            <ul class="service-features">
+              <li>Roof orientation and condition analysis</li>
+              <li>Solar panel placement optimization</li>
+              <li>Electrical system compatibility check</li>
+              <li>Energy storage potential assessment</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Solar Power Integration -->
+    <section class="services-section alt-bg" id="solar">
+      <div class="container">
+        <div class="section-title">
+          <h2>Solar Power Integration</h2>
+          <p>Transforming homes with clean, renewable energy systems</p>
+        </div>
+
+        <div class="solar-process">
+          <div class="process-steps">
+            <div class="process-step">
+              <div class="step-icon">
+                <i class="fas fa-solar-panel"></i>
+              </div>
+              <h4>Existing Solar-Powered Condos</h4>
+              <p>
+                We specialize in properties already equipped with solar systems,
+                ensuring immediate energy savings.
+              </p>
+            </div>
+
+            <div class="process-step">
+              <div class="step-icon">
+                <i class="fas fa-chart-line"></i>
+              </div>
+              <h4>Solar Energy Evaluation</h4>
+              <p>
+                Detailed assessment of solar system performance, generation
+                capacity, and maintenance requirements.
+              </p>
+            </div>
+
+            <div class="process-step">
+              <div class="step-icon">
+                <i class="fas fa-bolt"></i>
+              </div>
+              <h4>Clean Energy Systems</h4>
+              <p>
+                Integration of high-efficiency solar panels, inverters, and
+                smart energy management systems.
+              </p>
+            </div>
+
+            <div class="process-step">
+              <div class="step-icon">
+                <i class="fas fa-home"></i>
+              </div>
+              <h4>Energy-Efficient Homes</h4>
+              <p>
+                Complementary upgrades including LED lighting, smart
+                thermostats, and energy-efficient appliances.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Condo Listing & Presentation -->
+    <section class="services-section" id="listings">
+      <div class="container">
+        <div class="section-title">
+          <h2>Condo Listing & Presentation</h2>
+          <p>
+            Transparent, detailed property presentations that highlight solar
+            benefits
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-number">04</div>
+            <div class="service-icon">
+              <i class="fas fa-list-alt"></i>
+            </div>
+            <h3>Detailed Property Listings</h3>
+            <p>
+              Comprehensive listings that go beyond basic details to include
+              solar specifications and energy performance data.
+            </p>
+            <ul class="service-features">
+              <li>Complete property specifications</li>
+              <li>Solar system details and performance data</li>
+              <li>Estimated energy savings calculations</li>
+              <li>Environmental impact metrics</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <div class="service-number">05</div>
+            <div class="service-icon">
+              <i class="fas fa-images"></i>
+            </div>
+            <h3>High-Quality Visuals</h3>
+            <p>
+              Professional photography and virtual tours that showcase both the
+              property and its sustainable features.
+            </p>
+            <ul class="service-features">
+              <li>Professional property photography</li>
+              <li>360-degree virtual tours</li>
+              <li>Solar system close-ups and details</li>
+              <li>Neighborhood and community visuals</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <div class="service-number">06</div>
+            <div class="service-icon">
+              <i class="fas fa-ruler-combined"></i>
+            </div>
+            <h3>Comprehensive Documentation</h3>
+            <p>
+              All necessary documents and information presented clearly for
+              informed decision-making.
+            </p>
+            <ul class="service-features">
+              <li>Detailed floor plans and measurements</li>
+              <li>Solar benefit analysis and projections</li>
+              <li>Utility cost comparison reports</li>
+              <li>Property history and upgrades documentation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Buyer Consultation Services -->
+    <section class="services-section alt-bg" id="consultation">
+      <div class="container">
+        <div class="section-title">
+          <h2>Buyer Consultation Services</h2>
+          <p>Personalized guidance tailored to your unique needs as a couple</p>
+        </div>
+
+        <div class="consultation-grid">
+          <div class="consultation-content">
+            <h3>Personalized Condo Guidance</h3>
+            <p>
+              We understand that every couple has unique needs and preferences.
+              Our consultation services are designed to help you find the
+              perfect sustainable home that fits your lifestyle, budget, and
+              values.
+            </p>
+
+            <div class="consultation-features">
+              <li>
+                <h4>Couple-Focused Recommendations</h4>
+                <p>
+                  Properties selected based on shared spaces, privacy needs, and
+                  lifestyle compatibility.
+                </p>
+              </li>
+              <li>
+                <h4>Lifestyle-Based Property Matching</h4>
+                <p>
+                  Understanding your daily routines, hobbies, and future plans
+                  to recommend suitable homes.
+                </p>
+              </li>
+              <li>
+                <h4>Budget-Friendly Options</h4>
+                <p>
+                  Transparent cost analysis including solar savings to help you
+                  make informed financial decisions.
+                </p>
+              </li>
+            </div>
+
+            <a href="#cta" class="cta-button" style="margin-top: 30px"
+              >Schedule Your Consultation</a
+            >
+          </div>
+
+          <div class="consultation-image">
+            <img
+              src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+              alt="Consultation Service"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Sustainability Advisory -->
+    <section class="services-section" id="advisory">
+      <div class="container">
+        <div class="section-title">
+          <h2>Sustainability Advisory</h2>
+          <p>
+            Expert guidance on eco-friendly living and long-term environmental
+            impact
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-number">07</div>
+            <div class="service-icon">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <h3>Eco-Friendly Living Advice</h3>
+            <p>
+              Comprehensive guidance on sustainable practices, from energy
+              conservation to waste reduction.
+            </p>
+            <ul class="service-features">
+              <li>Energy conservation strategies</li>
+              <li>Water-saving practices</li>
+              <li>Sustainable home maintenance</li>
+              <li>Eco-friendly lifestyle tips</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <div class="service-number">08</div>
+            <div class="service-icon">
+              <i class="fas fa-bolt"></i>
+            </div>
+            <h3>Energy-Saving Strategies</h3>
+            <p>
+              Practical solutions to maximize your solar investment and minimize
+              energy consumption.
+            </p>
+            <ul class="service-features">
+              <li>Peak usage optimization</li>
+              <li>Smart home integration</li>
+              <li>Energy monitoring systems</li>
+              <li>Seasonal efficiency tips</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <div class="service-number">09</div>
+            <div class="service-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>Long-Term Impact Analysis</h3>
+            <p>
+              Understanding the environmental and financial benefits of your
+              sustainable living choices.
+            </p>
+            <ul class="service-features">
+              <li>Carbon footprint reduction tracking</li>
+              <li>Long-term cost savings projections</li>
+              <li>Environmental impact assessment</li>
+              <li>Sustainability progress monitoring</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Site Visit & Scheduling -->
+    <section class="services-section alt-bg" id="visits">
+      <div class="container">
+        <div class="section-title">
+          <h2>Site Visit & Scheduling</h2>
+          <p>Flexible, informative property tours designed for couples</p>
+        </div>
+
+        <div class="docs-grid">
+          <div class="doc-card">
+            <div class="doc-icon">
+              <i class="fas fa-calendar-alt"></i>
+            </div>
+            <h3>Flexible Visit Scheduling</h3>
+            <p>
+              We work around your schedule with weekend and evening appointments
+              available to accommodate busy couples.
+            </p>
+          </div>
+
+          <div class="doc-card">
+            <div class="doc-icon">
+              <i class="fas fa-walking"></i>
+            </div>
+            <h3>Condo Walkthroughs</h3>
+            <p>
+              Comprehensive tours that focus on both the property features and
+              solar system functionality.
+            </p>
+          </div>
+
+          <div class="doc-card">
+            <div class="doc-icon">
+              <i class="fas fa-solar-panel"></i>
+            </div>
+            <h3>Solar System Demonstrations</h3>
+            <p>
+              Live demonstrations of solar system operation, monitoring tools,
+              and energy production.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Documentation & Transparency -->
+    <section class="services-section" id="documentation">
+      <div class="container">
+        <div class="section-title">
+          <h2>Documentation & Transparency</h2>
+          <p>Complete transparency in every step of the process</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-number">10</div>
+            <div class="service-icon">
+              <i class="fas fa-file-contract"></i>
+            </div>
+            <h3>Verified Legal Documents</h3>
+            <p>
+              All legal documents thoroughly reviewed and verified to ensure a
+              smooth, risk-free transaction.
+            </p>
+            <ul class="service-features">
+              <li>Property title verification</li>
+              <li>Solar system warranties and contracts</li>
+              <li>Building permits and approvals</li>
+              <li>Homeowners association documents</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <div class="service-number">11</div>
+            <div class="service-icon">
+              <i class="fas fa-handshake"></i>
+            </div>
+            <h3>Honest Pricing Details</h3>
+            <p>
+              Complete transparency in pricing with no hidden fees or unexpected
+              costs.
+            </p>
+            <ul class="service-features">
+              <li>Clear cost breakdowns</li>
+              <li>Solar savings projections</li>
+              <li>Utility cost comparisons</li>
+              <li>Maintenance cost estimates</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <div class="service-number">12</div>
+            <div class="service-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Risk-Free Transactions</h3>
+            <p>
+              Secure processes and professional support to ensure a smooth,
+              worry-free purchase experience.
+            </p>
+            <ul class="service-features">
+              <li>Secure transaction processes</li>
+              <li>Professional closing coordination</li>
+              <li>Post-purchase support guarantee</li>
+              <li>Satisfaction assurance</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Post-Purchase Support -->
+    <section class="services-section alt-bg" id="support">
+      <div class="container">
+        <div class="section-title">
+          <h2>Post-Purchase Support</h2>
+          <p>Continued support as you transition to sustainable living</p>
+        </div>
+
+        <div class="support-grid">
+          <div class="support-item">
+            <div class="support-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h3>Solar System Usage Guidance</h3>
+            <p>
+              Comprehensive training on operating and optimizing your solar
+              energy system for maximum efficiency.
+            </p>
+          </div>
+
+          <div class="support-item">
+            <div class="support-icon">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h3>Maintenance Recommendations</h3>
+            <p>
+              Guidance on maintaining your solar system and keeping your home
+              energy-efficient.
+            </p>
+          </div>
+
+          <div class="support-item">
+            <div class="support-icon">
+              <i class="fas fa-book-open"></i>
+            </div>
+            <h3>Sustainable Lifestyle Resources</h3>
+            <p>
+              Access to our library of resources on eco-friendly living
+              practices and community initiatives.
+            </p>
+          </div>
+
+          <div class="support-item">
+            <div class="support-icon">
+              <i class="fas fa-hand-holding-heart"></i>
+            </div>
+            <h3>Home Transition Support</h3>
+            <p>
+              Assistance with settling into your new sustainable home and
+              community.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Why Choose Link -->
+    <section class="services-section" id="why-choose">
+      <div class="container">
+        <div class="section-title">
+          <h2>Why Choose Link</h2>
+          <p>
+            The unique advantages of partnering with us for your sustainable
+            living journey
+          </p>
+        </div>
+
+        <div class="why-choose-grid">
+          <div class="choose-card">
+            <div class="choose-icon">
+              <i class="fas fa-award"></i>
+            </div>
+            <h3>Trusted Eco-Real Estate Partner</h3>
+            <p>
+              Specialized expertise in sustainable properties with a proven
+              track record of successful solar home transactions.
+            </p>
+          </div>
+
+          <div class="choose-card">
+            <div class="choose-icon">
+              <i class="fas fa-sun"></i>
+            </div>
+            <h3>Focus on Solar Energy</h3>
+            <p>
+              Deep technical knowledge of solar systems and their integration
+              into residential properties.
+            </p>
+          </div>
+
+          <div class="choose-card">
+            <div class="choose-icon">
+              <i class="fas fa-peace"></i>
+            </div>
+            <h3>Calm, Reliable Service</h3>
+            <p>
+              A stress-free approach that respects your time and decision-making
+              process as a couple.
+            </p>
+          </div>
+
+          <div class="choose-card">
+            <div class="choose-icon">
+              <i class="fas fa-heart"></i>
+            </div>
+            <h3>Couple-Centric Approach</h3>
+            <p>
+              Understanding the unique needs of couples and designing services
+              around your shared journey.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Final Call to Action -->
+    <section class="final-cta alt-bg" id="cta">
+      <div class="container">
+        <h2>Begin Your Sustainable Journey</h2>
+        <p>
+          Experience our comprehensive services and find your perfect
+          solar-powered home designed for couples who value sustainability and
+          comfort.
+        </p>
+
+        <div class="cta-buttons">
+          <a
+            href="#consultation"
+            class="cta-button"
+            style="font-size: 1.2rem; padding: 18px 40px"
+            >Talk to a Property Advisor</a
+          >
+          <a
+            href="condos.html"
+            class="cta-button"
+            style="
+              background: transparent;
+              border: 2px solid var(--accent-teal);
+              font-size: 1.2rem;
+              padding: 18px 40px;
+            "
+            >Explore Available Condos</a
+          >
+          <a
+            href="newsletter.html"
+            class="cta-button"
+            style="
+              background: linear-gradient(
+                45deg,
+                var(--accent-pink),
+                var(--accent-purple)
+              );
+              font-size: 1.2rem;
+              padding: 18px 40px;
+            "
+            >Subscribe for Updates</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+      <div class="footer-gradient"></div>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <div class="footer-logo">Link</div>
+            <p class="footer-description">
+              Comprehensive sustainable real estate services for couples seeking
+              solar-powered, eco-friendly living solutions.
+            </p>
+            <div class="social-links">
+              <a href="#" class="social-link"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-pinterest-p"></i
+              ></a>
+              <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h3 class="footer-heading">Our Services</h3>
+            <ul class="footer-links">
+              <li><a href="#curation">Property Curation</a></li>
+              <li><a href="#solar">Solar Integration</a></li>
+              <li><a href="#consultation">Buyer Consultation</a></li>
+              <li><a href="#advisory">Sustainability Advisory</a></li>
+              <li><a href="#support">Post-Purchase Support</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3 class="footer-heading">Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="service.html">Services</a></li>
+              <li><a href="product.html">Product</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3 class="footer-heading">Contact Info</h3>
+            <ul class="footer-links">
+              <li>
+                <a href="mailto:services@linkliving.com"
+                  >services@linkliving.com</a
+                >
+              </li>
+              <li><a href="tel:+15551234567">(555) 123-4567</a></li>
+              <li>123 Solar Way</li>
+              <li>Green City, GC 10001</li>
+              <li>Service Hours: 8am-8pm EST</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="copyright">
+          <p>
+            &copy; 2023 Link Sustainable Living. All rights reserved. |
+            Comprehensive Real Estate Services
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#hero" class="back-to-top" id="backToTop">
+      <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="service.js"></script>
+  </body>
+</html>
